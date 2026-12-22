@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ren’Py 视觉小说移植"
+  short_description: "将原作行为适配到 Ren’Py，验证演出、存档、触控与安卓性能"
+  default_prompt: "请用 $galgame-renpy-port 评估目标作品，选择一段分支与一次读档，验证画面、状态和安卓触控。"

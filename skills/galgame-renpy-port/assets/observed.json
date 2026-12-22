@@ -1,0 +1,51 @@
+{
+  "frame": [
+    2600,
+    1440
+  ],
+  "insets": [
+    20,
+    0,
+    20,
+    0
+  ],
+  "density": 2.5,
+  "controls": {
+    "back": [
+      68,
+      1248,
+      144,
+      144
+    ],
+    "hide": [
+      2164,
+      1248,
+      144,
+      144
+    ],
+    "menu": [
+      2388,
+      1248,
+      144,
+      144
+    ]
+  },
+  "steps": [
+    ["hide","hide_text",0,"hidden",0],
+    ["tap","restore_text",0,"play",0],
+    ["menu","open",0,"menu",0],
+    ["settings","open",0,"settings",0],
+    ["back","close",0,"menu",0],
+    ["back","close",0,"play",0],
+    ["qload","empty",0,"play",0],
+    ["qsave","saved",0,"play",0],
+    ["tap","advance",1,"play",1],
+    ["qload","loaded",0,"play",0],
+    ["bar_timeout","auto_hide",0,"bar_off",0],
+    ["old_toolbar_tap","wake",0,"play",0],
+    ["hide","hide_text",0,"hidden",0],
+    ["back","restore_text",0,"play",0],
+    ["tap","advance",1,"play",1],
+    ["skip","stop_unread",1,"play",1]
+  ]
+}
